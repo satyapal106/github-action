@@ -1,1 +1,1 @@
-console.log("Hello, GitHub Actions! This is a test script running in the browser.");
+console.log("Hello, GitHub Actions! This is a test script running in the browser
