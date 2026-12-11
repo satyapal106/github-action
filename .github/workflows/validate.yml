@@ -8,7 +8,7 @@ jobs:
          uses: actions/checkout@v4  
 
        - name: validate html files
-         run: test -f index.html
+         run: test -f about.html
        
        - name: validate js files
          run: test -f script.js
