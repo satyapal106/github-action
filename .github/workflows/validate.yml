@@ -1,0 +1,14 @@
+name: Validate files
+on: push
+jobs:
+   validate-file:
+      runs-on: ubuntu-latest
+      steps: 
+       -name: checkout repository
+        uses: actions/checkout@v4  
+
+       -name: validate html files
+        uses: test -f index.html || echo "index.html not found"
+       
+       -name: validate js files
+        uses: test -f script.js || echo "script.js not found"
