@@ -17,6 +17,7 @@ jobs:
         - name: validate js files
           run: test -f script.js
    validate-code:
+      needs: [validate-html, validate-js]
       runs-on: ubuntu-latest
       steps:
         - name: Checkout repo code
